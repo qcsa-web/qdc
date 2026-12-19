@@ -123,9 +123,9 @@ export default function Navbar() {
   ];
 
   // Quantum California pages are standalone — no site nav, so visitors stay on the event page
-  if (pathname?.startsWith('/quantum-california')) {
-    return null;
-  }
+  // if (pathname?.startsWith('/quantum-california')) {
+  //   return null;
+  // }
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-white/10" style={{ touchAction: 'manipulation' }}>
@@ -153,12 +153,12 @@ export default function Navbar() {
             >
               Home
             </Link>
-            <Link
+            {/* <Link
               href="/quantum-california"
               className="text-white/80 hover:text-white transition-colors duration-200 text-sm font-medium"
             >
               Quantum California
-            </Link>
+            </Link> */}
 
             {/* QDW Dropdown with nested sub-menus */}
             <div className="relative" ref={qdwDropdownRef}>
@@ -592,13 +592,13 @@ export default function Navbar() {
                 >
                   Home
                 </Link>
-                <Link
+                {/* <Link
                   href="/quantum-california"
                   className="text-white/80 hover:text-white hover:bg-white/10 transition-colors duration-200 text-sm font-medium px-4 py-3 rounded-lg"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   Quantum California
-                </Link>
+                </Link> */}
 
                 {/* Mobile QDW Section */}
                 <div className="px-4 py-2 mt-2">
